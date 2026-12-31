@@ -1,0 +1,365 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#F6F1E9">
+  <meta name="description" content="Plot Twist Year: a story of a changed direction, new doors, and lessons that stayed.">
+  <title>Plot Twist Year</title>
+  <link rel="stylesheet" href="tokens.css">
+  <link rel="stylesheet" href="components.css">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,300;0,6..72,400;1,6..72,300&family=DM+Mono:wght@400;500&family=Instrument+Sans:wght@400;500&display=swap">
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+  <script src="dali-motion.js"></script>
+</head>
+<body>
+  <div class="page-progress" id="page-progress" role="progressbar" aria-label="Page reading progress" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">
+    <span></span>
+  </div>
+
+  <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Switch to dark mode" aria-pressed="false">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8"/><path d="M12 4a8 8 0 0 0 0 16z"/></svg>
+  </button>
+
+  <header class="site-header">
+    <div class="brand">
+      <svg class="brand-mark" viewBox="0 0 24 24" aria-hidden="true">
+        <path d="M3 18h7l4-11h7M14 7l3-3m-3 3 4 2" fill="none" stroke="currentColor" stroke-width="1.5"/>
+        <circle cx="10" cy="18" r="1.5" fill="currentColor"/>
+      </svg>
+      <span>Year Notes</span>
+    </div>
+    <span class="header-meta">Personal review · 2026</span>
+  </header>
+
+  <main>
+    <section class="hero" aria-labelledby="page-title">
+      <div class="hero-copy">
+        <span class="hero-year" aria-label="2026">2026</span>
+        <span class="eyebrow hero-edition">PLOT TWIST YEAR · A story in five chapters</span>
+        <h1 id="page-title" style="text-align: left"><span class="hero-setup">I missed my path by</span><span class="hero-margin">0.05</span></h1>
+        <p class="hero-intro">A changed academic direction, a quiet goodbye, and doors that opened farther than I imagined.</p>
+        <div class="start-row">
+          <a class="primary-button" href="#story">Start the story <span aria-hidden="true">→</span></a>
+          <span class="scroll-hint">Five chapters, and what came after</span>
+        </div>
+      </div>
+
+      <figure class="hero-image-wrap">
+        <img class="hero-image" src="https://s3.amazonaws.com/shecodesio-production/studio_photos/images/000/000/045/large/lead.jpg?1797950492" alt="A dark lab notebook and a copper line turning across a blue page">
+        <figcaption class="image-caption">From a straight line to another possibility</figcaption>
+      </figure>
+
+      <svg class="hero-path" viewBox="0 0 1440 105" preserveAspectRatio="none" aria-hidden="true">
+        <path d="M0 74H470c70 0 78-40 150-40h170c60 0 64 38 120 38h130c55 0 68-42 128-42h272"/>
+        <circle cx="620" cy="34" r="4" fill="#d98a48"/>
+      </svg>
+    </section>
+
+    <aside class="hero-response">
+      <p>People told me, “If I were you, I’d give up.” I chose to be late instead.</p>
+    </aside>
+
+    <section class="story-shell" id="story" aria-label="Chapters of the year" style="background-color: #e9e0d2 !important">
+      <div class="story-nav" aria-label="Chapter navigation">
+        <span class="progress-label" id="progress-label">Chapter 1 of 5</span>
+        <div class="progress-track" role="progressbar" aria-label="Story progress" aria-valuemin="1" aria-valuemax="5" aria-valuenow="1">
+          <span class="progress-fill"></span>
+        </div>
+        <div class="nav-buttons">
+          <button type="button" id="prev-step" aria-label="Previous chapter">↑</button>
+          <button type="button" id="next-step" aria-label="Next chapter">↓</button>
+        </div>
+      </div>
+
+      <div class="story-list">
+        <svg class="story-path" viewBox="0 0 1000 1000" preserveAspectRatio="none" aria-hidden="true">
+          <path d="M500 0V170M500 170C650 170 680 260 820 260M500 170V1000"/>
+        </svg>
+        <article class="story-step" id="step-1" tabindex="-1" aria-labelledby="step-title-1">
+          <div class="story-copy" data-chapter="01">
+            <span class="step-count">01 / The academic turn</span>
+            <h2 id="step-title-1" data-motion-hover="lift" data-motion="zoom">A narrow margin changed the plan</h2>
+            <p>After two repeats, I missed my path by 0.05. I moved from Computer Science Engineering to Materials Science.</p>
+          </div>
+          <div class="story-art" aria-hidden="true">
+            <svg viewBox="0 0 220 180">
+              <path d="M12 126h72c21 0 21-62 49-62h72M133 64l-1 35c0 16 10 25 28 25h45" fill="none" stroke="currentColor" stroke-width="2"/>
+              <circle cx="84" cy="126" r="5" fill="currentColor"/><circle cx="133" cy="64" r="5" fill="currentColor"/>
+              <path d="M44 42h36M62 24v36M168 36l20 20m0-20-20 20" stroke="#D8C7B2" stroke-width="1"/>
+            </svg>
+            <span class="art-caption">From Computer Science Engineering to Materials Science</span>
+          </div>
+        </article>
+
+        <article class="story-step" id="step-2" tabindex="-1" aria-labelledby="step-title-2">
+          <div class="story-copy" data-chapter="02">
+            <span class="step-count">02 / A quiet goodbye</span>
+            <h2 id="step-title-2" data-motion-hover="tilt">A close friendship came to an end</h2>
+            <p>A close friendship came to an end. I’m keeping what mattered without asking it to return.</p>
+          </div>
+          <div class="story-art" aria-hidden="true">
+            <svg viewBox="0 0 220 180">
+              <path d="M42 82h42c18 0 25-16 38-16m0 0c17 0 23-21 39-21m-39 21c17 0 23 21 39 21m-39-21c18 0 25 16 38 16" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"/>
+              <circle cx="84" cy="82" r="7" fill="currentColor"/>
+              <circle cx="122" cy="66" r="7" fill="none" stroke="currentColor" stroke-width="3"/>
+              <circle cx="161" cy="45" r="7" fill="currentColor"/>
+              <circle cx="161" cy="87" r="7" fill="currentColor"/>
+              <path d="M38 132h144" stroke="currentColor" stroke-width="2" opacity=".35"/>
+            </svg>
+            <span class="art-caption">What mattered still matters</span>
+          </div>
+        </article>
+
+        <article class="story-step" id="step-3" tabindex="-1" aria-labelledby="step-title-3">
+          <div class="story-copy" data-chapter="03">
+            <span class="step-count">03 / Doors across the world</span>
+            <h2 id="step-title-3" data-motion-hover="grow" data-motion="zoom">Opportunities came from far away</h2>
+            <p>The Aspire Leaders Program was part of my year. So was a Women in STEM program.</p>
+          </div>
+          <div class="story-art" aria-hidden="true">
+            <svg viewBox="0 0 220 180">
+              <circle cx="108" cy="91" r="53" fill="none" stroke="currentColor" stroke-width="3"/>
+              <path d="M55 91h106M108 38c-19 17-28 34-28 53s9 36 28 53m0-106c19 17 28 34 28 53s-9 36-28 53M72 58c22 13 50 13 72 0m-72 66c22-13 50-13 72 0" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/>
+              <path d="M35 134 167 44m-28 0h28v28" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+              <circle cx="35" cy="134" r="5" fill="currentColor"/>
+            </svg>
+            <span class="art-caption">Aspire Leaders Program · Women in STEM program</span>
+          </div>
+        </article>
+
+        <article class="story-step" id="step-4" tabindex="-1" aria-labelledby="step-title-4">
+          <div class="story-copy" data-chapter="04">
+            <span class="step-count">04 / A new network</span>
+            <h2 id="step-title-4" data-motion-loop="pulse">New names, a wider horizon</h2>
+            <p>I won free access to paid courses. I built a new global network.</p>
+          </div>
+          <div class="story-art" aria-hidden="true">
+            <svg viewBox="0 0 220 180">
+              <g fill="none" stroke="currentColor" stroke-width="1.4">
+                <path d="M35 90 86 48l52 24 48-32M35 90l50 52 53-30 48 32M86 48l-1 94m53-70v40"/>
+              </g>
+              <g fill="#F6F1E9" stroke="currentColor" stroke-width="2">
+                <circle cx="35" cy="90" r="6"/><circle cx="86" cy="48" r="6"/><circle cx="138" cy="72" r="6"/>
+                <circle cx="186" cy="40" r="6"/><circle cx="85" cy="142" r="6"/><circle cx="138" cy="112" r="6"/><circle cx="186" cy="158" r="6"/>
+              </g>
+            </svg>
+            <span class="art-caption">Free access to paid courses · A new global network</span>
+          </div>
+        </article>
+
+        <article class="story-step" id="step-5" tabindex="-1" aria-labelledby="step-title-5">
+          <div class="story-copy" data-chapter="05">
+            <span class="step-count">05 / What stays</span>
+            <h2 id="step-title-5" data-motion-hover="lift" data-motion="focus">Not every change is a loss</h2>
+            <p>Repeating a year and saying goodbye did not end my story. I can keep moving without a complete map.</p>
+          </div>
+          <div class="story-art" aria-hidden="true">
+            <svg viewBox="0 0 220 180">
+              <path d="M110 153V82m0 31c-2-25-18-38-43-45m43 29c4-28 20-43 45-51M110 81c-1-22-12-37-31-49m33 77c20-16 36-19 57-16m-59-29c13-17 29-25 48-27" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+              <path d="M67 68c-16 1-25-8-27-22 16 0 25 8 27 22Zm44 14c-14-8-17-20-10-33 13 8 17 20 10 33Zm45-36c-2-16 6-27 20-32 2 15-6 27-20 32Zm-1 50c10-12 22-14 36-7-10 12-22 14-36 7ZM79 32c-12-9-14-21-6-34 12 9 14 21 6 34Z" fill="var(--np-panel)" stroke="currentColor" stroke-width="2.8" stroke-linejoin="round"/>
+              <path d="M62 154h96" fill="none" stroke="currentColor" stroke-width="2" opacity=".45"/>
+              <circle cx="110" cy="82" r="5" fill="currentColor"/>
+            </svg>
+            <span class="art-caption">The story goes on, and the line branches</span>
+          </div>
+        </article>
+      </div>
+
+      <section class="book-mode" id="book-mode" aria-labelledby="book-mode-heading">
+        <div class="book-mode__intro">
+          <span class="section-kicker">A keepsake edition</span>
+          <h2 id="book-mode-heading">The year, between two covers</h2>
+          <p>Open the book to revisit the turns, the people, and what stayed.</p>
+        </div>
+
+        <div class="book-cover" id="book-cover">
+          <svg class="book-cover__mark" viewBox="0 0 100 100" aria-hidden="true">
+            <path d="M18 72h23l16-44h26M58 28l9-10m-9 10 12 6M29 51h20"/>
+            <circle cx="41" cy="72" r="3" fill="currentColor"/>
+          </svg>
+          <div class="book-cover__title"><span>2026</span>Plot Twist</div>
+          <button class="primary-button" id="open-book" type="button">Open the book</button>
+        </div>
+
+        <div class="book-viewer" id="book-viewer" hidden aria-label="Interactive year review book">
+          <div class="book-viewer__toolbar">
+            <span class="book-counter" id="book-counter" aria-live="polite">02/08</span>
+            <div class="book-viewer__buttons" aria-label="Book navigation">
+              <button type="button" id="book-prev" aria-label="Previous pages">←</button>
+              <button type="button" id="book-next" aria-label="Next pages">→</button>
+              <button class="book-close" type="button" id="close-book">Close the book</button>
+            </div>
+          </div>
+
+          <div class="book-spread" id="book-spread" aria-label="Book pages">
+            <span class="book-ribbon" id="book-ribbon" aria-hidden="true"></span>
+
+            <article class="book-page" data-book-page="1" aria-label="Page 2, The academic turn" hidden>
+              <span class="book-page__kicker">01 / The academic turn</span>
+              <h3>A narrow margin changed the plan</h3>
+              <p>After two repeats, I missed my path by 0.05. I moved from Computer Science Engineering to Materials Science.</p>
+              <svg class="book-illustration" viewBox="0 0 220 120" aria-hidden="true">
+                <path d="M10 92h65c24 0 22-52 51-52h84M126 40v31c0 13 9 21 25 21h59"/>
+                <circle cx="75" cy="92" r="4"/><circle cx="126" cy="40" r="4"/>
+              </svg>
+              <span class="book-page__number">02</span>
+            </article>
+
+            <article class="book-page" data-book-page="2" aria-label="Page 3, A quiet goodbye" hidden>
+              <span class="book-page__kicker">02 / A quiet goodbye</span>
+              <h3>A close friendship came to an end</h3>
+              <p>A close friendship came to an end. I’m keeping what mattered without asking it to return.</p>
+              <svg class="book-illustration" viewBox="0 0 220 120" aria-hidden="true">
+                <path d="M14 78h48c20 0 24-38 49-38s30 38 51 38h43M32 96h150"/>
+                <circle cx="111" cy="40" r="6"/>
+              </svg>
+              <span class="book-page__number">03</span>
+            </article>
+
+            <article class="book-page" data-book-page="3" aria-label="Page 4, Doors across the world" hidden>
+              <span class="book-page__kicker">03 / Doors across the world</span>
+              <h3>Opportunities came from far away</h3>
+              <p>The Aspire Leaders Program was part of my year. So was a Women in STEM program.</p>
+              <svg class="book-illustration" viewBox="0 0 220 120" aria-hidden="true">
+                <path d="M20 94h55l27-26 30 7 56-49M160 26h28v28"/>
+                <circle cx="75" cy="94" r="4"/><circle cx="102" cy="68" r="4"/><circle cx="132" cy="75" r="4"/>
+              </svg>
+              <span class="book-page__number">04</span>
+            </article>
+
+            <article class="book-page" data-book-page="4" aria-label="Page 5, A new network" hidden>
+              <span class="book-page__kicker">04 / A new network</span>
+              <h3>New names, a wider horizon</h3>
+              <p>I won free access to paid courses. I built a new global network.</p>
+              <svg class="book-illustration" viewBox="0 0 220 120" aria-hidden="true">
+                <path d="m24 63 45-38 49 22 52-32M24 63l48 43 49-29 49 32M69 25l3 81m46-59v30"/>
+                <circle cx="24" cy="63" r="4"/><circle cx="69" cy="25" r="4"/><circle cx="118" cy="47" r="4"/><circle cx="170" cy="15" r="4"/><circle cx="72" cy="106" r="4"/><circle cx="121" cy="77" r="4"/><circle cx="170" cy="109" r="4"/>
+              </svg>
+              <span class="book-page__number">05</span>
+            </article>
+
+            <article class="book-page" data-book-page="5" aria-label="Page 6, What stays" hidden>
+              <span class="book-page__kicker">05 / What stays</span>
+              <h3>Not every change is a loss</h3>
+              <p>Repeating a year and saying goodbye did not end my story. I can keep moving without a complete map.</p>
+              <svg class="book-illustration" viewBox="0 0 220 120" aria-hidden="true">
+                <path d="M12 78h53c24 0 28-40 55-40h31m-31 0c22 0 24 31 51 31h34m-85-31c18 0 24-23 47-23h31"/>
+                <circle cx="120" cy="38" r="5"/><circle cx="65" cy="78" r="3"/>
+              </svg>
+              <span class="book-page__number">06</span>
+            </article>
+
+            <article class="book-page book-page--quote" data-book-page="6" aria-label="Page 7, A note to myself" hidden>
+              <span class="book-page__kicker">A note to myself</span>
+              <h3>A year in reflection</h3>
+              <p>The year held a changed direction, a quiet goodbye, and new opportunities.</p>
+              <svg class="book-illustration" viewBox="0 0 220 120" aria-hidden="true">
+                <path d="M30 92c35-2 46-42 79-42s45 24 81-24M164 26h26v26"/>
+                <circle cx="109" cy="50" r="4"/>
+              </svg>
+              <span class="book-page__number">07</span>
+            </article>
+
+            <article class="book-page book-page--summary" data-book-page="7" aria-label="Page 8, Year summary" hidden>
+              <span class="book-page__kicker">Plot Twist Year · 2026</span>
+              <h3>A year in perspective</h3>
+              <p>From an unexpected academic turn and a quiet goodbye to international opportunities and a new global network. This year taught me that the road doesn’t have to be straight to lead forward.</p>
+              <p class="book-page__note">Change doesn’t cancel progress.</p>
+              <div class="book-mini-actions" aria-label="Summary sharing actions">
+                <button type="button" data-book-action="copy-link">Copy link</button>
+                <button type="button" data-book-action="save-card">Save / share</button>
+                <button type="button" data-book-action="copy-summary">Copy summary</button>
+              </div>
+              <span class="book-page__number">08</span>
+            </article>
+          </div>
+          <p class="book-help" id="book-help">Use the arrow buttons, left and right arrow keys, or swipe to turn pages.</p>
+        </div>
+      </section>
+
+      <section class="reflection-section" aria-labelledby="reflection-heading">
+        <div class="reflection-copy">
+          <span class="section-kicker">The reason I’m sharing</span>
+          <h2 id="reflection-heading" style="color: #231f20; line-height: 1.1; text-align: center; font-size: 26px" data-motion="rise" data-motion-speed="slow" data-motion-hover="grow">My field may have changed, but it inspired me to share my experiences.</h2>
+        </div>
+        <figure class="growth-plant" aria-hidden="true">
+          <svg viewBox="0 0 180 200">
+            <path class="plant-stem" d="M90 181C89 151 91 125 89 100c-2-29 8-51 18-72"/>
+            <path class="plant-leaf plant-leaf--left" d="M89 137C63 134 50 119 48 97c22 1 38 13 41 40Z"/>
+            <path class="plant-leaf plant-leaf--right" d="M90 110c25-3 39-18 41-39-22 1-38 13-41 39Z"/>
+            <path class="plant-leaf plant-leaf--low" d="M90 163c-20-2-32-13-34-30 18 1 30 10 34 30Z"/>
+            <path class="plant-leaf plant-leaf--top" d="M107 61c-2-20 8-34 25-42 2 18-7 32-25 42Z"/>
+            <path class="plant-ground" d="M48 182h84"/>
+          </svg>
+        </figure>
+      </section>
+
+      <section class="closing" id="summary" aria-labelledby="summary-heading">
+        <div class="closing-head">
+          <span class="section-kicker">An ending, not the end</span>
+          <h2 id="summary-heading">A year in perspective</h2>
+          <p>A small summary to keep the shape of the story.</p>
+        </div>
+
+        <div class="summary-card" id="share-card">
+          <div class="summary-card__main">
+            <span class="eyebrow">Plot Twist Year · 2026</span>
+            <h3>The path changed. The world got wider. <span class="success-arrow" aria-hidden="true">↗</span></h3>
+            <blockquote class="summary-quote">“Being late is better than quitting.”</blockquote>
+          </div>
+          <div class="summary-lines">
+            <div class="summary-line">
+              <b>The turn</b>
+              <span>From Computer Science Engineering to Materials Science</span>
+            </div>
+            <div class="summary-line">
+              <b>What opened up</b>
+              <span>Aspire Leaders Program, a Women in STEM program, and free access to paid courses</span>
+            </div>
+            <div class="summary-line">
+              <b>What ended</b>
+              <span>A close friendship, with gratitude and calm</span>
+            </div>
+            <div class="summary-line">
+              <b>What I learned</b>
+              <span>Change doesn’t cancel progress</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="share-controls">
+          <button class="primary-button" id="copy-link" type="button">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 15 15 9"/><path d="M7 17H6a4 4 0 0 1 0-8h4m4-2h4a4 4 0 0 1 0 8h-4"/></svg>
+            Copy link
+          </button>
+          <button class="secondary-button" id="share-card-action" type="button">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 16V3m-5 5 5-5 5 5"/><path d="M5 13v6a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-6"/></svg>
+            Save / share card
+          </button>
+          <button class="secondary-button" id="copy-summary" type="button">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="8" y="8" width="12" height="13" rx="1"/><path d="M16 8V5a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v11a2 2 0 0 0 2 2h2"/></svg>
+            Copy summary
+          </button>
+        </div>
+        <p class="copy-status" id="copy-status" role="status" aria-live="polite"></p>
+        <div class="copy-fallback" id="copy-fallback" hidden>
+          <label for="share-url">Copy the link manually</label>
+          <input id="share-url" type="text" readonly>
+        </div>
+        <p class="reader-close">Your path can change too.</p>
+      </section>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <span>Written for myself, shared on my own terms.</span>
+    <span class="footer-mark">Plot twist</span>
+    <nav class="footer-actions scroll-experience-actions" aria-label="Page actions">
+      <a href="#summary"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5m-6 6 6-6 6 6"/></svg>Back to the summary</a>
+      <a href="#story"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h14v16H5z"/><path d="M8 8h8v16H5z"/></svg>Read the chapters</a>
+    </nav>
+  </footer>
+</body>
+</html>
